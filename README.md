@@ -349,4 +349,4 @@ These extensions are outside the current project scope.
 
 **NERV — Cricket Performance Intelligence**
 
-*Measuring performance when it matters most.*
+
